@@ -1,0 +1,37 @@
+Welcome to the SOEN341_Project wiki!
+
+Team Meeting #1 minutes:
+
+09/21/2021 12:00PM to 1:00PM : Abhinav, Eyad, Laila, Simren, Stirling, Zeineb
+
+-introduction of the members of the team
+-brainstorming for the project idea
+-checking members' github accounts
+-creating the repository 
+-adding a readme.md to the repo with members' names 
+-setting a weekly meeting time with the TA
+
+
+1st Meeting with the TA: 
+
+09/23/2021 12:00PM to 12:15PM : Abhinav, Eyad, Laila, Simren, Stirling, Zeineb, Hristo, Matthew, and the TA
+
+Discussing Sprint 1 requirements:
+-Prompt the user to log in 
+-Corresponding database to store the user's answers and questions
+-Breakdown tasks 
+-Databases and Frameworks 
+-Meeting will be replacing the tutorial time
+
+
+Team Meeting #2 minutes:
+
+09/28/2021 12:20PM to 1:30PM : Abhinav, Eyad, Laila, Simren, Stirling, Zeineb, Hristo, Matthew
+
+-Creating Wiki Page
+-Assigning issues to members 
+-Selecting Project idea
+-Naming the project
+-Assigning 3 user stories to members 
+-Emailing the TA about this week's meeting 
+ 
