@@ -26,13 +26,16 @@ Discussing Sprint 1 requirements:
 
 Team Meeting #2 minutes:
 
-09/28/2021 12:20PM to 1:30PM : Abhinav, Eyad, Laila, Simren, Stirling, Zeineb, Hristo, Matthew
+09/28/2021 12:20PM to 2:00PM : Abhinav, Eyad, Laila, Simren, Stirling, Zeineb, Hristo, Matthew
 
 * -Creating Wiki Page
 * -Assigning issues to members 
 * -Selecting Project idea
 * -Naming the project
+* -Adding project description, core features, and objectives
 * -Assigning 3 user stories to members 
 * -Emailing the TA about this week's meeting 
 * -Choosing language and framework and updating readme.md
+* -Creating pull requests and adding reviewers
+* -Reference commits with issue numbers
  
