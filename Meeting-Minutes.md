@@ -34,4 +34,5 @@ Team Meeting #2 minutes:
 * -Naming the project
 * -Assigning 3 user stories to members 
 * -Emailing the TA about this week's meeting 
+* -Choosing language and framework and updating readme.md
  
