@@ -39,3 +39,12 @@ Team Meeting #2 minutes:
 * -Creating pull requests and adding reviewers
 * -Reference commits with issue numbers
  
+Sprint #1 Meeting with the TA: 
+
+09/30/2021 4:15PM to 4:32PM : Eyad, Laila, Simren, Stirling, Zeineb, Matthew
+
+* -discussed user stories and sub user stories 
+* -prioritized user stories 
+* -discussed risk 
+* -assigned a value to each user story 
+* -set a time for next meeting 
