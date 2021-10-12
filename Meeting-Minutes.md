@@ -55,6 +55,8 @@ Team Meeting #3 minutes:
 
 * -Setting the story points for all the user stories 
 * -Ranking all the user stories 
-* -Set the goal for the next meeting (everyone must set up Travis CI and learn some basic skills)
+* -Set up Travis CI
+* -Set the goal for the next meeting (learn some basic skills)
 * -discuss the risks of each user story
 * -Updated GitHub Repository 
+* -Set date and time for next meeting 
