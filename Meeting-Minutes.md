@@ -48,3 +48,13 @@ Sprint #1 Meeting with the TA:
 * -discussed risk 
 * -assigned a value to each user story 
 * -set a time for next meeting 
+
+Team Meeting #3 minutes:
+
+12/10/2021 12:15PM to 1:30PM : Abhinav, Eyad, Laila, Simren, Stirling, Hristo, Matthew
+
+* -Setting the story points for all the user stories 
+* -Ranking all the user stories 
+* -Set the goal for the next meeting (everyone must set up Travis CI and learn some basic skills)
+* -discuss the risks of each user story
+* -Updated GitHub Repository 
