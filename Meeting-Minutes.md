@@ -60,3 +60,22 @@ Team Meeting #3 minutes:
 * -discuss the risks of each user story
 * -Updated GitHub Repository 
 * -Set date and time for next meeting 
+
+In between sprints Meeting with the TA: 
+
+10/14/2021 12:00PM to 12:30PM : Abhinav, Laila, Simren, Stirling, Zeineb, Hristo, Matthew
+
+* -discussed user stories and sub user stories 
+* -discussed risk 
+* -discussed Sprint#2 core features to be implemented 
+* -reviewed git repo organization 
+
+Team Meeting #4 minutes:
+
+10/14/2021 7:00PM to 8:00PM : Abhinav, Laila, Simren, Stirling, Zeineb, Hristo, Matthew
+
+* -Deciding on which core features to implement for Sprint#2 
+* -Moving user stories and issues from Sprint#2 to Sprint#3
+* -Discuss the priority of each Sprint#2 issue
+* -Discussing pages to be implemented on the project
+* -Discussing ui ux design 
