@@ -79,3 +79,4 @@ Team Meeting #4 minutes:
 * -Discuss the priority of each Sprint#2 issue
 * -Discussing pages to be implemented on the project
 * -Discussing ui ux design 
+* -Set date and time for next meeting 
