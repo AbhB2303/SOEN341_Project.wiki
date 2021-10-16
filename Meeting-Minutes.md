@@ -72,7 +72,7 @@ In between sprints Meeting with the TA:
 
 Team Meeting #4 minutes:
 
-10/14/2021 7:00PM to 8:00PM : Abhinav, Laila, Simren, Stirling, Zeineb, Hristo, Matthew
+10/14/2021 7:00PM to 8:16M : Abhinav, Laila, Simren, Stirling, Zeineb, Hristo, Matthew
 
 * -Deciding on which core features to implement for Sprint#2 
 * -Moving user stories and issues from Sprint#2 to Sprint#3
