@@ -1,0 +1,1 @@
+![](file:///C:/Users/benma/OneDrive%20-%20Concordia%20University%20-%20Canada/Documents/SOEN%20341/BlockDiagram-Page-3.jpg)
