@@ -70,13 +70,31 @@ In between sprints Meeting with the TA:
 * -discussed Sprint#2 core features to be implemented 
 * -reviewed git repo organization 
 
+Sprint #2 team meeting with the TA:
+
+10/21/2021 12:00PM to 12:21M : Abhinav, Simren, Stirling, Zeineb, Hristo, Eyad, TA
+
+* -Sprint retrospective with TA
+* -Deciding on extra features
+* -Demo was not completed due to technical issues
+* -Decided on emailing the demo to the TA later in the day
+
 Team Meeting #4 minutes:
 
-10/14/2021 7:00PM to 8:16M : Abhinav, Laila, Simren, Stirling, Zeineb, Hristo, Matthew
+10/22/2021 6:00PM to 7:13M : Abhinav, Laila, Simren, Stirling, Zeineb, Hristo, Matthew, Eyad
 
-* -Deciding on which core features to implement for Sprint#2 
-* -Moving user stories and issues from Sprint#2 to Sprint#3
-* -Discuss the priority of each Sprint#2 issue
-* -Discussing pages to be implemented on the project
+* -Discuss the priority of each Sprint#3 issue
+* -Discussing pextra features to be implemented
+* -Discussing ui ux design 
+* -Breaking down tasks and assigning them to team members
+* -Set date and time for next meeting 
+
+Team Meeting #5 minutes:
+
+11/9/2021 5:00PM to 6:19M : Abhinav, Laila, Simren, Stirling, Zeineb, Hristo, Matthew, Eyad
+
+* -Deciding on which issues to push to sprint#4 
+* -Progress check on each team member's tasks
+* -Discuss the priority of each Sprint#3 issue
 * -Discussing ui ux design 
 * -Set date and time for next meeting 
